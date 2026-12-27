@@ -5,7 +5,7 @@ Thank you for your interest. This file tells you how to claim work, report probl
 ## Before you start
 
 - Find an issue. Join the [PulseEngine Discord](https://discord.gg/VU8RUByEeG). Its commission board lists the open issues, and you can ask questions there.
-- Claim an issue. Comment on it on GitHub, so that two people do not work on the same thing. You can hold at most two issues at a time. When a pull request for one of them is merged, you can claim another.
+- Claim an issue. Comment on it on GitHub, so that two people do not work on the same thing. Wait until a maintainer assigns it to you before you open a pull request. You can hold at most two issues at a time. When a pull request for one of them is merged, you can claim another.
 - Use one GitHub account. Claims from a second account of the same person count toward the same limit of two.
 - Read [`docs/project-plan.md`](docs/project-plan.md). It defines the scope. Ideas that are out of scope go in an issue first. Do not send a pull request for them.
 - For security problems, do not open a public issue. Read [`SECURITY.md`](SECURITY.md).
